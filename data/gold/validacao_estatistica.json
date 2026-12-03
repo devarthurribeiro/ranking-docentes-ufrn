@@ -1,0 +1,133 @@
+{
+  "generated_at": "2026-12-01T20:37:35+00:00",
+  "versao_id": "v1.0",
+  "resumo_ufrn": {
+    "total_docentes_ativos": 2865,
+    "total_elegiveis": 2228,
+    "score_medio": 58.21,
+    "score_mediano": 59.45,
+    "score_dp": 14.81,
+    "score_p25": 48.84,
+    "score_p75": 68.73,
+    "distribuicao_estrelas": {
+      "5": 101,
+      "4": 668,
+      "3": 850,
+      "2": 505,
+      "1": 104
+    },
+    "pct_com_avaliacao_discente": 94.1
+  },
+  "resumo_eaj": {
+    "total_docentes_eaj": 120,
+    "total_elegiveis_eaj": 102,
+    "com_lattes": 116,
+    "com_openalex": 90,
+    "cobertura_lattes_pct": 96.7,
+    "cobertura_openalex_pct": 75.0,
+    "score_medio_eaj": 48.93,
+    "score_mediano_eaj": 56.35,
+    "docente_referencia": {
+      "siape": "1375337",
+      "nome": "JOSENALDE BARBOSA DE OLIVEIRA",
+      "id_lattes": "0503501772199456",
+      "has_lattes": true,
+      "has_openalex": true,
+      "score_final": 66.02,
+      "estrelas": 4,
+      "rank_geral": 718,
+      "rank_centro": 25
+    }
+  },
+  "validacao_externa": {
+    "variavel_externa": "avaliacoes-de-desempenho-de-docentes.pontuacao_total",
+    "n_pareados": 2072,
+    "spearman_rho": 0.6591,
+    "p_value": 1.638e-258,
+    "interpretacao": "Correlação positiva estatisticamente significativa com a pontuação oficial de progressão docente da UFRN (usada exclusivamente para validação externa, sem vazamento na fórmula)."
+  },
+  "sensibilidade_pesos": [
+    {
+      "cenario": "avaliacao -5 p.p.",
+      "pilar": "avaliacao",
+      "delta_pp": -5,
+      "kendall_tau_global": 0.9835,
+      "kendall_tau_top100": 0.9332,
+      "sobreposicao_top100_pct": 99.0
+    },
+    {
+      "cenario": "avaliacao +5 p.p.",
+      "pilar": "avaliacao",
+      "delta_pp": 5,
+      "kendall_tau_global": 0.982,
+      "kendall_tau_top100": 0.9064,
+      "sobreposicao_top100_pct": 97.0
+    },
+    {
+      "cenario": "ensino -5 p.p.",
+      "pilar": "ensino",
+      "delta_pp": -5,
+      "kendall_tau_global": 0.9681,
+      "kendall_tau_top100": 0.8286,
+      "sobreposicao_top100_pct": 97.0
+    },
+    {
+      "cenario": "ensino +5 p.p.",
+      "pilar": "ensino",
+      "delta_pp": 5,
+      "kendall_tau_global": 0.9675,
+      "kendall_tau_top100": 0.8593,
+      "sobreposicao_top100_pct": 93.0
+    },
+    {
+      "cenario": "pesquisa -5 p.p.",
+      "pilar": "pesquisa",
+      "delta_pp": -5,
+      "kendall_tau_global": 0.9544,
+      "kendall_tau_top100": 0.8293,
+      "sobreposicao_top100_pct": 93.0
+    },
+    {
+      "cenario": "pesquisa +5 p.p.",
+      "pilar": "pesquisa",
+      "delta_pp": 5,
+      "kendall_tau_global": 0.9592,
+      "kendall_tau_top100": 0.8538,
+      "sobreposicao_top100_pct": 94.0
+    },
+    {
+      "cenario": "extensao -5 p.p.",
+      "pilar": "extensao",
+      "delta_pp": -5,
+      "kendall_tau_global": 0.9351,
+      "kendall_tau_top100": 0.7957,
+      "sobreposicao_top100_pct": 86.0
+    },
+    {
+      "cenario": "extensao +5 p.p.",
+      "pilar": "extensao",
+      "delta_pp": 5,
+      "kendall_tau_global": 0.9387,
+      "kendall_tau_top100": 0.7996,
+      "sobreposicao_top100_pct": 94.0
+    }
+  ],
+  "sensibilidade_shrinkage": [
+    {
+      "shrinkage_m": 15,
+      "referencia_oficial": false,
+      "kendall_tau_score_final": 0.9971
+    },
+    {
+      "shrinkage_m": 30,
+      "referencia_oficial": true,
+      "kendall_tau_score_final": 0.9967
+    },
+    {
+      "shrinkage_m": 50,
+      "referencia_oficial": false,
+      "kendall_tau_score_final": 0.9949
+    }
+  ],
+  "tau_medio_pesos_global": 0.9611
+}

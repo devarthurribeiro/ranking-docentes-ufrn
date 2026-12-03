@@ -1,0 +1,13 @@
+.git
+.venv
+.pytest_cache
+__pycache__
+*.pyc
+frontend
+data/bronze
+data/silver
+data/gold/parquet
+data/gold/ranking_docentes_ufrn.db
+docs
+tests
+scripts/generate_*.py

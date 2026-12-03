@@ -1,0 +1,63 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        caderno: {
+          shell: '#112A26',
+          'shell-hover': '#1A3B35',
+          'shell-active': '#214A43',
+          'shell-muted': '#A3BEB8',
+          chalk: '#F7F8F6',
+          surface: '#FFFFFF',
+          linen: '#ECEFEA',
+          'linen-hover': '#F2F4F0',
+          line: '#D5DBD4',
+          'line-strong': '#B8C2B7',
+          ink: '#141C1A',
+          'ink-secondary': '#3E4C47',
+          'ink-muted': '#5A6964',
+          cobalt: '#1B56B5',
+          'cobalt-hover': '#14438F',
+          'cobalt-soft': '#EAF0FA',
+          'cobalt-border': '#BFD3F2',
+          ochre: '#B8760A',
+          'star-fill': '#D48B0C',
+          'ochre-soft': '#FDF6E7',
+          'ochre-border': '#E8CFA0',
+          'ochre-text': '#7A4D04',
+        },
+        ufrn: {
+          navy: '#112A26',
+          deep: '#1A3B35',
+          blue: '#1B56B5',
+          cyan: '#0E7C7B',
+          gold: '#B8760A',
+          amber: '#D48B0C',
+          bg: '#F7F8F6',
+          border: '#D5DBD4',
+          muted: '#5A6964',
+        },
+        pillar: {
+          avaliacao: '#1B56B5',
+          ensino: '#0E7C7B',
+          pesquisa: '#5B4BB7',
+          extensao: '#2E7D4F',
+          aberto: '#B8760A',
+        },
+      },
+      fontFamily: {
+        sans: ['"Hanken Grotesk"', 'system-ui', '-apple-system', 'sans-serif'],
+        display: ['"Hanken Grotesk"', 'system-ui', '-apple-system', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+      },
+      boxShadow: {
+        card: '0 1px 2px rgba(17, 42, 38, 0.04)',
+        'card-hover': '0 4px 12px rgba(17, 42, 38, 0.08)',
+        floating: '0 12px 32px rgba(17, 42, 38, 0.22)',
+      },
+    },
+  },
+  plugins: [],
+};

@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  body {
+    background-color: #F7F8F6;
+    color: #141C1A;
+    font-family: "Hanken Grotesk", system-ui, -apple-system, sans-serif;
+    caret-color: #1B56B5;
+  }
+
+  ::selection {
+    background-color: #EAF0FA;
+    color: #112A26;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid #1B56B5;
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom range slider for "Meu Ranking" simulator */
+input[type='range'].ufrn-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 3px;
+  background: #D5DBD4;
+  outline: none;
+}
+
+input[type='range'].ufrn-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  background: #112A26;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 1px 3px rgba(17, 42, 38, 0.28);
+  cursor: pointer;
+  transition: transform 0.14s ease, background-color 0.14s ease;
+}
+
+input[type='range'].ufrn-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.08);
+  background: #1B56B5;
+}
+
+input[type='range'].ufrn-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  background: #112A26;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 1px 3px rgba(17, 42, 38, 0.28);
+  cursor: pointer;
+  transition: transform 0.14s ease, background-color 0.14s ease;
+}
+
+input[type='range'].ufrn-slider::-moz-range-thumb:hover {
+  background: #1B56B5;
+}

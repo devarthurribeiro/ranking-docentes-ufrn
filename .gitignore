@@ -1,0 +1,35 @@
+# Dados gerados localmente (Bronze / Silver / Gold)
+data/bronze/
+data/silver/
+data/gold/*.db
+!data/gold/ranking_docentes_ufrn.db.gz
+data/gold/*.db-shm
+data/gold/*.db-wal
+data/gold/parquet/
+
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Ambiente e SO
+.env
+.env.local
+.DS_Store
+Thumbs.db
+
+/.agent/*
+/.agents/*
+
+node_modules
